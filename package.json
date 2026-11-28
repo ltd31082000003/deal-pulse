@@ -1,0 +1,7 @@
+{
+  "name": "deal-pulse",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real Black Friday & Cyber Week Deal Finder with Price History Verification",
+  "license": "MIT"
+}
